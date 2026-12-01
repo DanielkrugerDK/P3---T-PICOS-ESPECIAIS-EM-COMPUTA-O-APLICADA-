@@ -39,7 +39,7 @@ Sem Git, dá para baixar o ZIP da branch pelo site do GitHub (botão *Code → D
 Conteúdo:
 - `Bowling_RL.ipynb`: o notebook já executado, com todas as saídas.
 - `roteiro_video.md`: o roteiro do vídeo.
-- `modelos/`: os 4 agentes treinados (~92 MB no total).
+- `modelos/`: os agentes treinados (4 curtos + `ppo_longo`, ~113 MB no total).
 - `logs/`: pontuação de cada partida de treino.
 - `videos/`: `bowling_aleatorio.mp4` e `bowling_dqn.mp4`.
 
